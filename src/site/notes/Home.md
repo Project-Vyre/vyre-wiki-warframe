@@ -1,11 +1,13 @@
 ---
-{"dg-publish":true,"permalink":"/home/","tags":["gardenEntry"],"created":"2026-09-05T06:20:31.593-04:00","updated":"2026-09-29T17:49:32.705-04:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home/","tags":["gardenEntry"],"created":"2026-09-05T06:20:31.593-04:00","updated":"2026-10-21T10:43:19.359-04:00","dg-note-properties":{}}
 ---
 
 This is CelestialAbyss's Obsidian Vault for Warframe. Its purpose is to serve as a public knowledgebase based on my own personal testing. It is very much a work in progress and as such pages may be incomplete or lack any text.
 
 > [!NOTICE] 
 > For the best viewing experience if you are not on the Digital Garden version of the Obsidian Vault, it is recommended to open this in Obsidian instead of browsing through it manually file by file. Download it from here for your respective operating system: https://obsidian.md
+> 
+> You can then download the Obsidian Vault from this GitHub repository here: https://github.com/Project-Vyre/Obsidian-Warframe or you can use GitHub Desktop to clone the repository locally and open the vault folder through Obsidian that way.
 # Index
 
 - [[Roots/Tier Lists\|Tier Lists]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/weapons/incarnon/incarnon-genesis/primary/vectis-incarnon-genesis/","tags":["Primary","Sniper"],"created":"2026-09-05T06:48:03.756-04:00","updated":"2026-09-30T04:49:33.787-04:00","dg-note-properties":{"tags":["Primary","Sniper"],"links":["[[Roots/Incarnon Genesis]]","[[Roots/Branches/Incarnon Genesis Primary]]"]}}
+{"dg-publish":true,"permalink":"/weapons/incarnon/incarnon-genesis/primary/vectis-incarnon-genesis/","tags":["Primary","Sniper"],"created":"2026-09-05T06:48:03.756-04:00","updated":"2026-10-27T06:33:26.470-04:00","dg-note-properties":{"tags":["Primary","Sniper"],"links":["[[Roots/Incarnon Genesis]]","[[Roots/Branches/Incarnon Genesis Primary]]"]}}
 ---
 
 ![VectisIncarnonGenesis.png\|256](/img/user/Assets/VectisIncarnonGenesis.png)
@@ -7,6 +7,18 @@
 
 ---
 # Vectis Prime Builds
+
+> [!example]- Recommended Vectis Riven Layout(s)
+> Recommended Riven layouts include:
+> 
+> # Viral
+> 
+> - +Viral
+> - +Critical Damage
+> - +Critical Chance
+> - -Fire Rate
+> 
+> Again, [[Mods/Primary/Foundation/Semi-Rifle Cannonade\|Semi-Rifle Cannonade]] locks the Rate of Fire so the Negative RoF trait on the Riven is entirely mitigated. I *originally* thought the negative Ammo Maximum reducing the reserves to 42 bullets would be harmless, but in further testing after using the primary form of Vectis Prime I have found myself running out of ammo.
 
 ## Incarnon Evolutions
 
@@ -43,6 +55,7 @@ Critical Parallel (2) is preferred as it's reliably active over you having to he
 +25% Headshot Damage
 
 ## Viral Debilitate
+
 Current build is as follows from top left on the 1st row to bottom right on the 2nd row.
 - Arcane: [[Arcanes/Primary Weapon Arcanes/Primary Debilitate\|Primary Debilitate]]
 - Exilus: [[Mods/Primary/Corrupted/Vile Precision\|Vile Precision]]
