@@ -6,8 +6,8 @@ Complete with detailed notes and explanations.
 
 # Text
 
-- [[Documents/Tier Lists/Text Warframe Tier Lists/Incarnon Genesis Tier List\|Incarnon Genesis Tier List]]
-- [[Documents/Tier Lists/Text Warframe Tier Lists/Innate Incarnon Weapon Tier List\|Innate Incarnon Weapon Tier List]]
+- [[Documents/Tier Lists/Text Weapon Tier Lists/Incarnon Genesis Tier List\|Incarnon Genesis Tier List]]
+- [[Documents/Tier Lists/Text Weapon Tier Lists/Innate Incarnon Weapon Tier List\|Innate Incarnon Weapon Tier List]]
 
 # Canvas
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/weapons/incarnon/incarnon-genesis/primary/vectis-incarnon-genesis/","tags":["Primary","Sniper"],"created":"2026-09-05T06:48:03.756-04:00","updated":"2026-10-27T06:33:26.470-04:00","dg-note-properties":{"tags":["Primary","Sniper"],"links":["[[Roots/Incarnon Genesis]]","[[Roots/Branches/Incarnon Genesis Primary]]"]}}
+{"dg-publish":true,"permalink":"/weapons/incarnon/incarnon-genesis/primary/vectis-incarnon-genesis/","tags":["Primary","Sniper"],"created":"2026-09-05T06:48:03.756-04:00","updated":"2026-11-03T03:52:42.358-05:00","dg-note-properties":{"tags":["Primary","Sniper"],"links":["[[Roots/Incarnon Genesis]]","[[Roots/Branches/Incarnon Genesis Primary]]"]}}
 ---
 
 ![VectisIncarnonGenesis.png\|256](/img/user/Assets/VectisIncarnonGenesis.png)
@@ -19,6 +19,7 @@
 > - -Fire Rate
 > 
 > Again, [[Mods/Primary/Foundation/Semi-Rifle Cannonade\|Semi-Rifle Cannonade]] locks the Rate of Fire so the Negative RoF trait on the Riven is entirely mitigated. I *originally* thought the negative Ammo Maximum reducing the reserves to 42 bullets would be harmless, but in further testing after using the primary form of Vectis Prime I have found myself running out of ammo.
+
 
 ## Incarnon Evolutions
 
@@ -54,10 +55,16 @@ Critical Parallel (2) is preferred as it's reliably active over you having to he
 
 +25% Headshot Damage
 
-## Viral Debilitate
+
+> [!INFO] Deadhead or Debilitate?
+> The reality is that Vectis Prime does so much damage that it doesn't really need to use Debilitate. The only use case scenario would be to cause a build with a Viral / Corrosive Spliced Riven to deal more unique status effects to build into [[Mods/Primary/Galvanized/Galvanized Aptitude\|Galvanized Aptitude]]. Otherwise, [[Arcanes/Primary Weapon Arcanes/Primary Deadhead\|Primary Deadhead]] should be used.
+
+
+## Viral Heat
 
 Current build is as follows from top left on the 1st row to bottom right on the 2nd row.
-- Arcane: [[Arcanes/Primary Weapon Arcanes/Primary Debilitate\|Primary Debilitate]]
+
+- Arcane: [[Arcanes/Primary Weapon Arcanes/Primary Deadhead\|Primary Deadhead]] / [[Arcanes/Primary Weapon Arcanes/Primary Debilitate\|Primary Debilitate]]
 - Exilus: [[Mods/Primary/Corrupted/Vile Precision\|Vile Precision]]
 
 | [[Mods/Primary/Elemental/60 60 Mods/Rifle/Rime Rounds\|Rime Rounds]]         | [[Mods/Primary/Elemental/60 60 Mods/Rifle/Malignant Force\|Malignant Force]] | [[Mods/Primary/Galvanized/Galvanized Chamber\|Galvanized Chamber]]   | [[Mods/Primary/Foundation/Vital Sense\|Vital Sense]]    |
