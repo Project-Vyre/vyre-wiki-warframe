@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/warframes/nova/","tags":["Warframe"],"created":"2026-09-15T15:33:19.360-04:00","updated":"2026-10-09T07:23:37.684-04:00","dg-note-properties":{"tags":["Warframe"],"links":["[[Roots/Warframes]]"]}}
+{"dg-publish":true,"permalink":"/warframes/nova/","tags":["Warframe"],"created":"2026-09-15T15:33:19.360-04:00","updated":"2026-12-09T00:11:33.883-05:00","dg-note-properties":{"tags":["Warframe"],"links":["[[Roots/Warframes]]"]}}
 ---
 
 # Abilities
 
 > [!TIP]
-> Nova's 
+> Nova's abilities
 ## Passive
 
 > [!QUOTE] In-game Tooltip
